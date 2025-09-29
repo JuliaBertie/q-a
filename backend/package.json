@@ -1,0 +1,24 @@
+{
+  "name": "qaa-backend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev:chain": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia",
+    "compile": "hardhat compile",
+    "start:server": "node src/server.js"
+  },
+  "dependencies": {
+    "@fhevm/solidity": "^0.8.0",
+    "@openzeppelin/contracts": "^5.0.2",
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "@fhevm/hardhat-plugin": "0.1.0",
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.26.0"
+  }
+}
+

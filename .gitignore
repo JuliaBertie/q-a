@@ -1,0 +1,34 @@
+# Node
+node_modules/
+
+# Build outputs
+frontend/dist/
+backend/artifacts/
+backend/cache/
+backend/fhevmTemp/
+backend/build-info/
+
+# Local video (keep repo small)
+demo.mp4
+
+# Env
+.env
+backend/.env
+frontend/.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Misc
+*.local
+**/.parcel-cache/
